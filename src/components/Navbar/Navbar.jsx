@@ -1,6 +1,6 @@
-import React from "react";
+import React, { useState } from "react";
 import Link from "./Link";
-
+import { CircleX, Menu } from "lucide-react";
 
 const navigationData = [
   {
@@ -30,13 +30,24 @@ const navigationData = [
   },
 ];
 const Navbar = () => {
+  const [open, setOpen] = useState(false);
+  const links = navigationData.map((route) => (
+    <Link key={route.id} route={route}></Link>
+  ));
   return (
-    <nav>
-      <ul className="flex">
-        {navigationData.map((route) => (
-          <Link key={route.id} route={route}></Link>
-        ))}
-      </ul>
+    <nav className="flex justify-between  mx-5 ">
+      <span className="flex" onClick={() => setOpen(!open)}>
+        {open ? (
+          <CircleX className="md:hidden"></CircleX>
+        ) : (
+          <Menu className="md:hidden"></Menu>
+        )}
+        <ul className={`md:hidden absolute  duration-1000 text-black
+          ${open?'top-8':'-top-50'} bg-amber-200`} >{links}</ul>
+        <h3 className="ml-5">My Navbar</h3>
+      </span>
+      <ul className="hidden md:flex">{links}</ul>
+      <button>SignIn</button>
 
       {/* <ul className="flex">
         {navigationData.map((route) => (

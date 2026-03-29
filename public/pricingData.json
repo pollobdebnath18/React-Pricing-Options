@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": 999,
+    "duration": "Monthly",
+    "popular": false,
+    "description": "Perfect for beginners who want basic gym access and simple workouts.",
+    "features": [
+      "Access to Gym Equipment",
+      "Locker Facility",
+      "Cardio Equipment Access",
+      "1 Group Class per Week",
+      "Free WiFi",
+      "Gym Orientation Session"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "price": 1999,
+    "duration": "Monthly",
+    "popular": true,
+    "description": "Best for regular gym users who want more classes and fitness support.",
+    "features": [
+      "All Basic Features",
+      "Unlimited Group Classes",
+      "Fitness Assessment",
+      "Diet Chart Guidance",
+      "Strength Training Area",
+      "Monthly Progress Tracking"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": 2999,
+    "duration": "Monthly",
+    "popular": false,
+    "description": "Ideal for fitness enthusiasts who want personal training and extra facilities.",
+    "features": [
+      "All Standard Features",
+      "Personal Trainer (2 Sessions/Week)",
+      "Custom Workout Plan",
+      "Sauna & Steam Bath",
+      "Body Composition Analysis",
+      "Guest Pass (2 per Month)"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Elite Plan",
+    "price": 4999,
+    "duration": "Monthly",
+    "popular": false,
+    "description": "Designed for serious athletes who want premium facilities and full support.",
+    "features": [
+      "All Premium Features",
+      "Dedicated Personal Trainer",
+      "Nutrition Consultation",
+      "24/7 Gym Access",
+      "VIP Locker Access",
+      "Priority Class Booking"
+    ]
+  }
+]
