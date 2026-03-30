@@ -1,7 +1,7 @@
 import React from "react";
 
 const Link = ({ route }) => {
-  console.log(route);
+  // console.log(route);
   const {name, path} = route;
   return (
     <div>

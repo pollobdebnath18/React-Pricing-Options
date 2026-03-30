@@ -2,7 +2,7 @@
   {
     "id": 1,
     "name": "Basic Plan",
-    "price": 999,
+    "price": "$999/month",
     "duration": "Monthly",
     "popular": false,
     "description": "Perfect for beginners who want basic gym access and simple workouts.",
@@ -11,14 +11,14 @@
       "Locker Facility",
       "Cardio Equipment Access",
       "1 Group Class per Week",
-      "Free WiFi",
-      "Gym Orientation Session"
+      "Free WiFi"
+      
     ]
   },
   {
     "id": 2,
     "name": "Standard Plan",
-    "price": 1999,
+    "price": "$1,999/month",
     "duration": "Monthly",
     "popular": true,
     "description": "Best for regular gym users who want more classes and fitness support.",
@@ -29,12 +29,14 @@
       "Diet Chart Guidance",
       "Strength Training Area",
       "Monthly Progress Tracking"
-    ]
+    ],
+    "population":true
   },
+  
   {
     "id": 3,
     "name": "Premium Plan",
-    "price": 2999,
+    "price": "$2,999/month",
     "duration": "Monthly",
     "popular": false,
     "description": "Ideal for fitness enthusiasts who want personal training and extra facilities.",
@@ -44,13 +46,16 @@
       "Custom Workout Plan",
       "Sauna & Steam Bath",
       "Body Composition Analysis",
-      "Guest Pass (2 per Month)"
+      "Guest Pass (2 per Month)",
+      "Access to Premium Workout Zones",
+      "Weekly Progress Reports"
+     
     ]
   },
   {
     "id": 4,
     "name": "Elite Plan",
-    "price": 4999,
+    "price": "$4,999/month",
     "duration": "Monthly",
     "popular": false,
     "description": "Designed for serious athletes who want premium facilities and full support.",
